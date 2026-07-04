@@ -44,7 +44,7 @@ pip install pandas
 3. Run the program:
 
 ```bash
-python sales_analyzer.py
+python analyzer.py
 ```
 
 ## Sample Analysis
